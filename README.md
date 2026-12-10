@@ -107,14 +107,10 @@ developer:
 
 # 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Frytrlksana&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Frytrlksana&theme=transparent&hide_border=true" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/Frytrlksana/Frytrlksana/metrics-output/github-metrics.svg" alt="GitHub Metrics" />
   <br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Frytrlksana&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Frytrlksana&theme=transparent&hide_border=true" alt="GitHub Streak" />
 </div>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Frytrlksana&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
