@@ -15,6 +15,16 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
+      - name: Ensure metrics-output branch exists
+        run: |
+          if ! git ls-remote --exit-code --heads "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" metrics-output >/dev/null 2>&1; then
+            git init -b metrics-output
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "chore: initialize metrics-output branch"
+            git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" metrics-output
+          fi
+
       - name: General & Languages Metrics
         uses: lowlighter/metrics@latest
         with:
